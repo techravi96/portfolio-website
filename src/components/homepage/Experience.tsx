@@ -11,8 +11,22 @@ interface Experience {
 
 const experiences: Experience[] = [
   {
-    period: "JANUARY 2020 — PRESENT",
-    role: "SENIOR UI DEVELOPER",
+    period: "April 2026 — PRESENT",
+    role: "Frontend Developer (Freelance)",
+    company: "Freelance Consultant",
+    location: "India",
+    points: [
+     "Design and develop custom, pixel-perfect web interfaces from client specifications using React.js, Next.js, and Tailwind CSS, ensuring 100% cross-device responsiveness.",
+     "Collaborate with clients to understand their business goals and translate them into functional, user-friendly web applications.",
+     "Implement performance optimizations, including code splitting, lazy loading, and Lighthouse score improvements, resulting in faster load times and improved SEO.",
+     "Leveraged modern AI developer tooling (Claude, Gemini, Cursor) for rapid UI prototyping, component scaffolding, and debugging, accelerating client delivery time.",
+      "Conduct technical SEO and performance audits using Google Lighthouse, GTmetrix, and Google Search Console, optimizing Core Web Vitals to maintain performance scores.",
+
+    ],
+  },
+  {
+    period: "JANUARY 2020 — FEBRUARY 2026",
+    role: "FRONTEND UI DEVELOPER",
     company: "Arachnomesh Technologies Pvt. Ltd",
     location: "Noida Sec 62, India",
     points: [

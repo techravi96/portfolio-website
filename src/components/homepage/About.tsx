@@ -128,7 +128,7 @@ export default function About() {
               <p className="text-white/60 text-base leading-relaxed font-body">
                   I'm a{" "}
                   <span className="text-white font-semibold">
-                    Web Designer & UI Developer
+                    Frontend Developer
                   </span>{" "}
                   with 7+ years of experience in Angular, React, Next.js and modern UI development.
                 </p>

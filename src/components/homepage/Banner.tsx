@@ -57,7 +57,7 @@ export default function Banner() {
           <p
             className="text-white/40 text-[clamp(12px,1.6vw,25px)] font-display tracking-[0.35em]"
           >
-            UI DEVELOPER · FRONTEND DEV
+          FRONTEND DEV · UI DEVELOPER 
           </p>
 
           {/* Bio */}
@@ -121,7 +121,8 @@ export default function Banner() {
                 <span
                   className="text-white/60 text-[15px] font-display tracking-[0.2em] font-semibold"
                 >
-                   UI DEVELOPER
+                   
+                   FRONTEND DEVELOPER
                 </span>
               </div>
             </div>
