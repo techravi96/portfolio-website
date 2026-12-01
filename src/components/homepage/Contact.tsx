@@ -380,7 +380,7 @@ export default function Contact() {
                         ? "noopener noreferrer"
                         : undefined
                     }
-                    className="group flex items-center gap-5 border border-white/8 bg-[#111111] px-5 py-4 hover:border-[#00D4FF]/40 hover:bg-[#111111] transition-all duration-300"
+                    className="group flex items-center gap-5 border border-white/10 bg-[#111111] px-5 py-4 hover:border-[#00D4FF]/40 hover:bg-[#111111] transition-all duration-300"
                   >
                     {/* Icon box */}
                     <div className="w-10 h-10 flex items-center justify-center bg-[#00D4FF]/10 text-[#00D4FF] shrink-0 group-hover:bg-[#00D4FF] group-hover:text-black transition-all duration-300">
@@ -422,7 +422,7 @@ export default function Contact() {
                   delay: 0.25,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                className="border border-white/8 bg-[#111111] p-5 flex flex-col gap-3"
+                className="border border-white/10 bg-[#111111] p-5 flex flex-col gap-3"
               >
                 {statusItems.map((item, i) => (
                   <div key={i} className="flex items-center gap-3">
@@ -444,7 +444,7 @@ export default function Contact() {
                 delay: 0.25,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="flex flex-col justify-center"
+              className="flex flex-col justify-center mt-10"
             >
               <div className="border border-white/10 bg-[#111111] p-6 sm:p-8 flex flex-col gap-6 relative overflow-hidden">
                 {/* Top accent line */}
