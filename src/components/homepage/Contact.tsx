@@ -3,7 +3,7 @@ import type { FormEvent } from "react";
 import { motion, useInView, AnimatePresence } from "motion/react";
 
 // Get your free key at https://web3forms.com and paste it below
-const WEB3FORMS_ACCESS_KEY = "a25ce8f6-2be1-4478-a68c-783c647627ca";
+const WEB3FORMS_ACCESS_KEY: string = "a25ce8f6-2be1-4478-a68c-783c647627ca";
 
 const contactItems = [
   {
@@ -224,8 +224,8 @@ export default function Contact() {
     }
 
     if (
-      !WEB3FORMS_ACCESS_KEY ||
-      WEB3FORMS_ACCESS_KEY === "a25ce8f6-2be1-4478-a68c-783c647627ca"
+      !WEB3FORMS_ACCESS_KEY.trim() ||
+      WEB3FORMS_ACCESS_KEY === "YOUR_WEB3FORMS_ACCESS_KEY"
     ) {
       setStatus("error");
       setErrorMsg(
